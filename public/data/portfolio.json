@@ -1,0 +1,316 @@
+{
+  "profile": {
+    "name": "Kavini K.",
+    "initials": "KK",
+    "tagline": "Final Year IT Student • 2027",
+    "title": "Aspiring Software Engineer.",
+    "bio": "I am a passionate final-year Information Technology student interested in software development, full-stack development, UI/UX design, and Artificial Intelligence. I enjoy learning new technologies, developing creative applications, and solving real-world problems.",
+    "availability": "Available for opportunities",
+    "graduation": "2027",
+    "projectCount": "3+",
+    "points": [
+      "Open to internships and job opportunities",
+      "Interested in Software and Full-Stack Development"
+    ],
+    "aboutTitle": "Passionate about learning, building, and solving real-world problems through technology.",
+    "projectsTitle": "Projects that showcase my technical skills.",
+    "skillsTitle": "Technologies and tools I work with.",
+    "educationTitle": "My academic journey",
+    "experienceTitle": "My internship experience",
+    "achievementsTitle": "Achievements & Leadership",
+    "achievementsDescription": "Demonstrating leadership, teamwork, sportsmanship, and active involvement in college and community activities through achievements and leadership responsibilities.",
+    "interestsTitle": "Areas of interest",
+    "about": [
+      "I am Kavini K., a final-year B.Tech Information Technology student at Jerusalem College of Engineering, Chennai. I am interested in software development, full-stack development, UI/UX design, and Artificial Intelligence. I enjoy learning new technologies and building creative applications.",
+      "I have completed an internship in Front-End Development where I worked on an E-Commerce website using React.js and Tailwind CSS. My career goal is to become a skilled Software Engineer and contribute to meaningful and impactful projects."
+    ]
+  },
+  "stats": [
+    { "value": "8.05", "label": "CGPA" },
+    { "value": "3+", "label": "Projects" },
+    { "value": "1", "label": "Internship" }
+  ],
+  "projects": [
+    {
+      "title": "E-Commerce Website",
+      "type": "Full Stack Web Application",
+      "description": "Developed a responsive E-Commerce web application that provides users with a convenient online shopping experience. The platform allows users to explore products, browse different categories, and access shopping-related features through a user-friendly interface. The application focuses on responsive design, smooth navigation, and an organized product browsing experience.",
+      "stack": ["React.js", "Tailwind CSS", "JavaScript", "MySQL"],
+      "features": [
+        {
+          "title": "User Authentication",
+          "description": "Provides login functionality for users to access their accounts."
+        },
+        {
+          "title": "Product Categories",
+          "description": "Organizes products into different categories for easy browsing."
+        },
+        {
+          "title": "Product Display",
+          "description": "Displays product information in a structured layout."
+        },
+        {
+          "title": "Responsive Design",
+          "description": "Supports desktop, tablet, and mobile devices."
+        },
+        {
+          "title": "User-Friendly Interface",
+          "description": "Provides simple navigation and a convenient shopping experience."
+        }
+      ],
+      "github": "https://github.com/kavinik1106-del/E-cart-project"
+    },
+    {
+      "title": "AquaAlert – AI-Based Dam Safety System",
+      "type": "AI-Based Web Application",
+      "description": "AquaAlert is an AI-based dam safety and real-time flood monitoring system designed to monitor environmental conditions and identify potential flood risks. The application focuses on monitoring important parameters such as water levels and rainfall conditions. It provides monitoring information through a centralized dashboard and supports early warning awareness during potentially dangerous situations.",
+      "stack": ["React.js", "Python", "MySQL"],
+      "features": [
+        {
+          "title": "Water Level Monitoring",
+          "description": "Tracks water-level information to understand changes in dam water conditions."
+        },
+        {
+          "title": "Rainfall Monitoring",
+          "description": "Monitors rainfall information to identify changing weather conditions."
+        },
+        {
+          "title": "Flood Risk Assessment",
+          "description": "Uses collected information to support the identification of potential flood-risk conditions."
+        },
+        {
+          "title": "Alert System",
+          "description": "Displays warning information when monitored conditions indicate potential risks."
+        },
+        {
+          "title": "Monitoring Dashboard",
+          "description": "Presents important information in an organized visual format."
+        }
+      ]
+    },
+    {
+      "title": "Hospital Management System",
+      "type": "Web Application",
+      "description": "Developed a web-based Hospital Management System to simplify the organization and management of basic hospital and patient information. The application provides a structured interface for handling hospital-related records and helps organize information efficiently. It focuses on improving accessibility, reducing manual record-management effort, and providing a user-friendly experience.",
+      "stack": ["HTML5", "CSS3", "JavaScript"],
+      "features": [
+        {
+          "title": "Patient Information Management",
+          "description": "Organizes and displays basic patient details."
+        },
+        {
+          "title": "Hospital Records",
+          "description": "Provides a structured way to maintain hospital-related information."
+        },
+        {
+          "title": "Data Organization",
+          "description": "Helps arrange information systematically."
+        },
+        {
+          "title": "User Interface",
+          "description": "Offers a simple and easy-to-navigate interface."
+        },
+        {
+          "title": "Responsive Design",
+          "description": "Supports different screen sizes."
+        }
+      ]
+    },
+    {
+      "title": "Motobond Industries – Inventory Management System",
+      "type": "MERN Stack Application",
+      "description": "Developed a full-stack Inventory Management System for Motobond Industries to manage adhesive tape inventory used in automotive branding and stickering applications.\n\nThe application focuses on tracking inventory movements, monitoring roll measurements, and managing material transactions. It helps organize product information and provides better visibility into purchases, material consumption, and returned materials.",
+      "stack": ["MongoDB", "Express.js", "React.js", "Node.js", "Tailwind CSS"],
+      "features": [
+        {
+          "title": "Product Management",
+          "description": "Allows users to manage product information and maintain organized product records."
+        },
+        {
+          "title": "Roll Metre Tracking",
+          "description": "Tracks adhesive tape inventory based on roll measurements in metres."
+        },
+        {
+          "title": "Purchase Management",
+          "description": "Maintains purchase-related information to monitor incoming inventory."
+        },
+        {
+          "title": "Material Consumption Tracking",
+          "description": "Records the quantity of materials consumed during business operations."
+        },
+        {
+          "title": "Return Management",
+          "description": "Helps maintain records of returned materials and update inventory information."
+        },
+        {
+          "title": "Admin Enquiry Management",
+          "description": "Provides an administrative interface to manage and review customer enquiries."
+        }
+      ]
+    }
+  ],
+  "skills": [
+    { "name": "Java", "category": "Programming Languages" },
+    { "name": "JavaScript", "category": "Programming Languages" },
+    { "name": "HTML5", "category": "Frontend" },
+    { "name": "CSS3", "category": "Frontend" },
+    { "name": "Tailwind CSS", "category": "Frontend" },
+    { "name": "React.js", "category": "Frontend" },
+    { "name": "SQL", "category": "Database" },
+    { "name": "DBMS", "category": "Database" },
+    { "name": "OOPS", "category": "Core Concepts" },
+    { "name": "Git", "category": "Tools & Platforms" },
+    { "name": "GitHub", "category": "Tools & Platforms" },
+    { "name": "Vercel", "category": "Tools & Platforms" },
+    { "name": "Render", "category": "Tools & Platforms" }
+  ],
+  "education": [
+    {
+      "role": "B.Tech Information Technology",
+      "company": "Jerusalem College of Engineering, Chennai",
+      "period": "2023 — 2027",
+      "summary": "Currently pursuing final-year B.Tech Information Technology with interest in software development, web technologies, database management, and application design."
+    },
+    {
+      "role": "Higher Secondary Education",
+      "company": "Government Model Higher Secondary School",
+      "period": "Completed",
+      "summary": "Completed higher secondary education and developed a strong interest in technology and computer science."
+    }
+  ],
+  "internships": [
+    {
+      "role": "Front-End Development Intern",
+      "company": "Viskamnix Technologies",
+      "period": "December 2025 – January 2026",
+      "summary": "Worked on developing an E-Commerce web application using React.js and Tailwind CSS. Gained practical experience in front-end development, component-based architecture, and responsive web design.",
+      "responsibilities": [
+        "Developed responsive user interfaces using React.js and Tailwind CSS.",
+        "Designed and implemented login pages and product category pages.",
+        "Created reusable React components for consistent UI development.",
+        "Worked on UI/UX improvements and mobile-friendly layouts.",
+        "Contributed to chatbot responsiveness and real-time UI interactions.",
+        "Participated in testing and improving application functionality."
+      ],
+      "project": "E-Commerce Website",
+      "technologies": ["React.js", "JavaScript", "Tailwind CSS", "MySQL", "GitHub"]
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Department Sports Captain",
+      "description": "Served as the Department Sports Captain, leading and motivating students to participate in various sports events. Coordinated team activities, encouraged teamwork, and played an active role in achieving first place in the department's overall sports competition."
+    },
+    {
+      "title": "Multiple Medals in College Sports",
+      "description": "Achieved multiple medals in various college-level sports competitions through consistent performance, dedication, and sportsmanship."
+    },
+    {
+      "title": "Department Overall Sports Champion",
+      "description": "Played an important role in leading the department towards securing the overall first-place position in college sports competitions through team coordination and collective effort."
+    },
+    {
+      "title": "School Blue Team Captain",
+      "description": "Served as the Blue Team Captain during school, demonstrating leadership, responsibility, team coordination, and active participation in school activities."
+    },
+    {
+      "title": "Rotary Club Member",
+      "description": "Actively participated in Rotary Club activities, supporting community initiatives, social responsibility, and collaborative activities."
+    },
+    {
+      "title": "Epoch Club Executive Member",
+      "description": "Served as an Executive Member of the Epoch Club, contributing to student activities, event coordination, teamwork, and club initiatives."
+    }
+  ],
+  "interests": [
+    "Java Programming & Core Java",
+    "Object-Oriented Programming (OOP)",
+    "Data Structures & Algorithms",
+    "Problem Solving & Logical Thinking",
+    "Full-Stack Web Development",
+    "Front-End & Back-End Development",
+    "Database Management & SQL",
+    "Software Engineering",
+    "Artificial Intelligence & Machine Learning"
+  ],
+  "resume": {
+    "name": "Kavini K.",
+    "degree": "B.Tech Information Technology",
+    "college": "Jerusalem College of Engineering, Chennai",
+    "graduation": "2027",
+    "cgpa": "8.05",
+    "objective": "Motivated final-year B.Tech Information Technology student with knowledge of Java, Python, JavaScript, React.js, web development, and database management. Interested in software development, full-stack development, and software testing. Seeking an opportunity to apply my technical skills, solve real-world problems, and grow as a software professional.",
+    "technicalSkills": [
+      { "category": "Programming Languages", "items": ["Java", "JavaScript"] },
+      { "category": "Frontend", "items": ["HTML5", "CSS3", "Tailwind CSS", "React.js"] },
+      { "category": "Database", "items": ["SQL", "DBMS"] },
+      { "category": "Core Concepts", "items": ["OOPS"] },
+      { "category": "Tools & Platforms", "items": ["Git", "GitHub", "Vercel", "Render"] }
+    ],
+    "internship": {
+      "role": "Front-End Development Intern",
+      "company": "Viskamnix Technologies",
+      "duration": "December 2025 – January 2026",
+      "points": [
+        "Developed user-friendly interfaces for an E-Commerce website.",
+        "Worked on login pages and product category pages.",
+        "Improved UI/UX and responsive layouts.",
+        "Used React.js and Tailwind CSS.",
+        "Worked with reusable React components."
+      ]
+    },
+    "projects": [
+      {
+        "title": "E-Commerce Website",
+        "technology": "React.js, Tailwind CSS, Node.js, MySQL",
+        "description": "Developed a responsive online shopping platform with user-friendly interfaces and shopping features."
+      },
+      {
+        "title": "AquaAlert",
+        "technology": "React.js, Python, MySQL",
+        "description": "Designed a system concept for monitoring dam water levels and identifying potential flood risks."
+      },
+      {
+        "title": "Hospital Management System",
+        "technology": "HTML, CSS, JavaScript",
+        "description": "Developed a basic web application for hospital management."
+      }
+    ],
+    "education": [
+      {
+        "program": "B.Tech Information Technology",
+        "college": "Jerusalem College of Engineering, Chennai",
+        "period": "2023–2027",
+        "cgpa": "CGPA: 8.05"
+      },
+      {
+        "program": "Higher Secondary",
+        "college": "Government Model Higher Secondary School",
+        "period": "Completed"
+      }
+    ],
+    "achievements": [
+      "Department Sports Captain",
+      "Multiple Medals in College Sports",
+      "Department Overall Sports Champion",
+      "School Blue Team Captain",
+      "Rotary Club Member",
+      "Epoch Club Executive Member"
+    ],
+    "strengths": [
+      "Leadership",
+      "Teamwork",
+      "Quick Learning",
+      "Problem Solving",
+      "Adaptability"
+    ]
+  },
+  "contact": {
+    "title": "Let’s connect and build something amazing!",
+    "email": "kavinik1106@gmail.com",
+    "github": "https://github.com/kavinik1106-del",
+    "linkedin": "https://www.linkedin.com/in/kavini-k/",
+    "location": "Chennai, Tamil Nadu, India",
+    "resumeUrl": "/Kavini_K_Resume.pdf"
+  }
+}
